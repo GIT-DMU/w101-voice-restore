@@ -1,0 +1,17 @@
+[project]
+name = "w101-voice-restore"
+version = "0.1.0"
+description = "Restore the localized voice-over of Wizard101 from voice files you supply"
+readme = "README.md"
+license = { text = "GPL-3.0-or-later" }
+requires-python = ">=3.10"
+dependencies = ["py7zr>=0.20"]
+
+[project.scripts]
+w101vr = "w101vr.cli:main"
+
+[tool.setuptools]
+packages = ["w101vr"]
+
+[tool.setuptools.package-data]
+w101vr = ["data/*.json"]
